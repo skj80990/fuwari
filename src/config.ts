@@ -29,7 +29,12 @@ export const siteConfig: SiteConfig = {
     enable: true,
     depth: 2,
   },
-  favicon: [],
+  favicon: [
+  {
+    src: "/favicon/favicon.png",
+    sizes: "256x256",
+  },
+],
 };
 
 export const navBarConfig: NavBarConfig = {

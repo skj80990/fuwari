@@ -17,7 +17,7 @@ export const siteConfig: SiteConfig = {
   },
   banner: {
     enable: true,
-    src: "assets/images/demo-banner.png",
+    src: "/images/banner.jpg",
     position: "center",
     credit: {
       enable: false,
@@ -46,9 +46,9 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-  avatar: "assets/images/demo-avatar.png",
+  avatar: "/images/avatar.jpg",
   name: "Imation",
-  bio: "二次元私宅",
+  bio: "二次元一枚",
   links: [
     {
       name: "GitHub",
